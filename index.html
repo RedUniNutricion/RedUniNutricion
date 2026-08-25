@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="logotipo.ico" type="image/x-icon">
+        <link rel="stylesheet" href="diseno.css">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+        <title>IN | Nut.BSA</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <meta name="theme-color" content="#FFFFFF99">
+
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    </head>
+    <body>
+        <!-- Fondo ambiental animado -->
+        <div id="lottie-background" class="lottie-bg-container"></div>
+        <!--Menú-->
+        <header class="header-menu" id="header-menu">
+            <nav class="nav container">
+                <div class="nav__mobile-wrapper">
+
+                    <div class="nav__menu" id="nav-menu">
+                        <ul class="nav__list" id="main-nav-list">
+                            <div class="nav__indicator"></div>
+                            <div class="logo">
+                                <a href="#"><img src="menu_run.png" alt="Logo Era Salud Activa" class="logo-img"></a>
+                            </div>
+
+                            <li class="nav__item">
+                                <a href="#Yo" class="nav__link">
+                                    <i class="material-symbols-outlined">home_app_logo</i>
+                                    <span>Inicio</span>
+                                </a>
+                            </li>
+
+                            <li class="nav__item">
+                                <a href="#Plan" class="nav__link">
+                                    <i class="material-symbols-outlined">thumbs_up_down</i>
+                                    <span>Reseñas</span>
+                                </a>
+                            </li>
+
+                            <li class="nav__item">
+                                <a href="#Secuencia" class="nav__link">
+                                    <i class="material-symbols-outlined">bookmark_stacks</i>
+                                    <span>Proceso</span>
+                                </a>
+                            </li>
+
+                            <li class="nav__item">
+                                <a href="#Nosotros" class="nav__link">
+                                    <i class="material-symbols-outlined">groups_2</i>
+                                    <span>Nosotros</span>
+                                </a>
+                            </li>
+
+                        </ul>
+
+                        <div class="mini-player-nav" id="mini-player-nav" style="display: none;">
+                            <img src="" alt="Cover" id="mini-cover" class="mini-cover">
+                            <div class="mini-info">
+                                <span id="mini-title" class="mini-title">Título</span>
+                                <span id="mini-artist" class="mini-artist">Artista</span>
+                            </div>
+                            <div class="mini-controls">
+                                <button id="mini-play-btn" class="mini-btn"><i class="ri-play-fill" id="mini-play-icon"></i></button>
+                                <button id="mini-next-btn" class="mini-btn"><i class="ri-skip-forward-fill"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav__action-button">
+                        <div class="fab-menu-container">
+                            <div class="fab-menu-options" id="fabMenuOptions">
+                                <a href="#Yo" class="fab-pill-option nav-fab-link">
+                                    <i class="material-symbols-outlined">home_app_logo</i><span>Inicio</span>
+                                </a>
+                                <a href="#Plan" class="fab-pill-option nav-fab-link">
+                                    <i class="material-symbols-outlined">thumbs_up_down</i><span>Reseñas</span>
+                                </a>
+                                <a href="#Secuencia" class="fab-pill-option nav-fab-link">
+                                    <i class="material-symbols-outlined">bookmark_stacks</i><span>Proceso</span>
+                                </a>
+                                <a href="#Nosotros" class="fab-pill-option nav-fab-link">
+                                    <i class="material-symbols-outlined">groups_2</i><span>Nosotros</span>
+                                </a>
+                                <button class="fab-pill-option theme-toggle-trigger">
+                                    <i class="theme-icon ri-sun-fill"></i><span>Tema</span>
+                                </button>
+                            </div>
+                            <button class="action-btn" id="mainFabToggle">
+                                <i class="material-symbols-outlined transition-icon">add</i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </nav>
+        </header>
+        <!--Seccion 01-->
+        <section id="Yo" class="Yo container">
+            <div class="yo__hero-card">
+                <!-- Columna Izquierda: Píldoras de Texto -->
+                <div class="yo__text-area">
+                    <div class="hero-pill pill-1">BUSCANDO</div>
+                    <div class="hero-pill pill-2">TÚ</div>
+                    <div class="hero-pill pill-3">MEJOR VERSIÓN</div>
+                </div>
+
+                <div class="yo__image-area">
+                    <img src="doctores_hero.png" alt="Profesionales Red Universitaria" class="yo__hero-img">
+                </div>
+            </div>
+        </section>
+        <!--Seccion 02-->
+        <section id="Plan" class="Plan container">
+            <div class="plan__grid">
+                
+                <!-- Tarjeta Izquierda (Texto Principal) -->
+                <div class="plan__left-card">
+                    <h2 class="plan__main-text">
+                        Plan NUTRICIONAL,<br>
+                        plan de<br>
+                        ENTRENAMIENTO<br>
+                        y todo adaptado a<br>
+                        TI.
+                    </h2>
+                </div>
+
+                <!-- Tarjeta Derecha (Mosaico) -->
+                <div class="plan__right-card">
+                    <!-- Fila de Imágenes -->
+                    <div class="plan__images-row">
+                        <!-- Sustituye por tus imágenes reales -->
+                        <img src="Plan_01.jpg" alt="Entrenamiento" class="plan__img-large">
+                        <img src="Plan_02.jpg" alt="Nutrición" class="plan__img-small">
+                    </div>
+
+                    <!-- Caja de Texto Flotante -->
+                    <div class="plan__floating-box">
+                        <h3>TRABAJANDO EN<br>CONJUNTO</h3>
+                    </div>
+
+                    <!-- Tarjeta de Testimonio -->
+                    <div class="plan__testimonial-card">
+                        <div class="testimonial__header">
+                            <img src="resena_ejemplo.jpg" alt="Cliente" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <span class="testimonial__name">Antonio Mandes Jiménez</span>
+                                <div class="testimonial__stars">
+                                    <!-- Iconos de estrellas vacías de Remix Icon -->
+                                    <i class="ri-star-line"></i>
+                                    <i class="ri-star-line"></i>
+                                    <i class="ri-star-line"></i>
+                                    <i class="ri-star-line"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial__text">Recomiendo ampliamente:).</p>
+                        <div class="testimonial__controls">
+                            <button class="nav-btn"><i class="ri-arrow-left-s-line"></i></button>
+                            <button class="nav-btn"><i class="ri-arrow-right-s-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        <!-- Sección 03 -->
+        <section id="Secuencia" class="Secuencia container">
+
+            <div class="secuencia__header">
+                <h2 class="secuencia__title">¿Cómo funciona?</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Item 1 (Izquierda) -->
+                <div class="timeline__item left">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__card">
+                        <img src="secuencia_01.jpg" alt="Toma de datos y clínica" class="timeline__bg-img">
+                        <div class="timeline__overlay"></div>
+                        <div class="timeline__icon"><i class="ri-pencil-line"></i></div>
+                        <div class="timeline__content">
+                            <p class="timeline__text short-text">Toma de datos, consentimiento<br>informado y creación de la<br>historia clínica.</p>
+                            <p class="timeline__text long-text">La recopilación de tus datos y la elaboración de tu historia clínica son herramientas fundamentales para entender tu contexto y diseñar un plan de salud seguro, efectivo y totalmente personalizado. A su vez, a través del consentimiento informado, garantizamos tu derecho a la transparencia: aseguramos que comprendas cómo protegemos tu información y que autorices cada paso de tu atención.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 (Derecha) -->
+                <div class="timeline__item right">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__card">
+                        <img src="secuencia_02.jpg" alt="Exploración física" class="timeline__bg-img">
+                        <div class="timeline__overlay"></div>
+                        <div class="timeline__icon"><i class="ri-stethoscope-line"></i></div>
+                        <div class="timeline__content">
+                            <p class="timeline__text short-text">Exploración física y toma de<br>signos vitales.</p>
+                            <p class="timeline__text long-text">La toma de signos vitales y la exploración física nos permiten conocer el estado real de tu cuerpo más allá de lo que dice la báscula. Estos pasos son indispensables para evaluar tu salud cardiovascular, detectar signos de deshidratación o identificar posibles deficiencias de vitaminas y minerales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 (Izquierda) -->
+                <div class="timeline__item left">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__card">
+                        <img src="secuencia_03.jpg" alt="Medidas antropométricas" class="timeline__bg-img">
+                        <div class="timeline__overlay"></div>
+                        <div class="timeline__icon"><i class="ri-body-scan-line"></i></div>
+                        <div class="timeline__content">
+                            <p class="timeline__text short-text">Toma de medidas<br>antropométricas.</p>
+                            <p class="timeline__text long-text">La toma de medidas antropométricas va mucho más allá de conocer tu peso. Nos permite descubrir tu composición corporal real: cuánta de esa masa corresponde a músculo, grasa o agua. Con esta información podemos diseñar un plan nutricional verdaderamente exacto y, lo más importante, evaluar de forma objetiva tus avances para asegurarnos de que estás perdiendo grasa o ganando fuerza de manera saludable.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Derecha) -->
+                <div class="timeline__item right">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__card">
+                        <img src="secuencia_04.jpg" alt="Plan personalizado" class="timeline__bg-img">
+                        <div class="timeline__overlay"></div>
+                        <div class="timeline__icon"><i class="ri-macbook-line"></i></div>
+                        <div class="timeline__content">
+                            <p class="timeline__text short-text">Creación de tu plan<br>personalizado de<br>entrenamiento y dieta.</p>
+                            <p class="timeline__text long-text">Cada cuerpo es único y responde de manera distinta a los alimentos y al ejercicio. Un plan estandarizado ignora tu metabolismo, tus rutinas y tu contexto de vida. La creación de un programa de alimentación y entrenamiento cien por ciento personalizado es indispensable porque adapta la ciencia clínica a tu día a día.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq__section">
+                <h2 class="faq__title">Preguntas frecuentes</h2>
+                
+                <div class="faq__container">
+                    <!-- Tarjeta Izquierda (Preguntas) -->
+                    <div class="faq__questions-card">
+                        <ul class="faq__list">
+                            
+                            <li class="faq__item" data-answer="El precio es de $400 mensuales.">¿Cuál es el precio por consulta?</li>
+                            <li class="faq__item" data-answer="No, el plan es integral. Incluye tanto la valoración nutricional como tu plan de entrenamiento personalizado.">¿Solo se incluye el plan nutricional?</li>
+                            <li class="faq__item" data-answer="Lo ideal es estar en ayunas para la toma de medidas, pero podemos adaptarnos a tus horarios sin problema.">¿Tengo que estar en ayunas?</li>
+                            <li class="faq__item" data-answer="Sí, realizamos un seguimiento constante y ajustes periódicos para asegurar tus resultados.">¿Se hace seguimiento?</li>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="faq__answer-area" id="faqAnswerArea">
+                        
+                        <div id="lottie-ai" class="faq__lottie"></div>
+
+                        <div class="faq__chatbot">
+                            <div class="faq__chat-bubble">
+                                <p id="faqAnswerText">Selecciona una pregunta...</p>
+                            </div>
+                            <div class="faq__chat-profile">
+                                <!-- Sustituye con el logo real de tu IA -->
+                                <img src="avatarai.jpg" alt="A.I. Avatar" class="faq__avatar-img">
+                                <div class="faq__status-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sección 04: Más (Equipo) -->
+        <section id="Nosotros" class="Mas container">
+            <div class="mas__header">
+                <h2 class="mas__title">
+                    Nuestro equipo de salud que <span class="highlight-blue">marcan la diferencia</span>
+                </h2>
+            </div>
+
+            <div class="team__grid">
+                <!-- Columna 1 -->
+                <div class="team__column">
+                    <div class="team__bubble team__bubble--top-right">
+                        "Eres quien hace que las cosas sucedan para los demás"
+                    </div>
+                    <img src="modelo_contacto_01.jpg" alt="Dr. José Manuel Felices" class="team__img">
+                    <div class="team__badge">
+                        <div class="team__badge-info">
+                            <h4>Dr. José Manuel Felices</h4>
+                            <p>Médico y científico</p>
+                        </div>
+                        <div class="team__badge-icon" 
+                            style="cursor: pointer;"
+                            data-role-pill="MÉDICO RADIÓLOGO, CIENTÍFICO Y PROFESOR"
+                            data-trayectoria='["Médico Especialista en Radiodiagnóstico.", "Máster en Anatomía Aplicada a la Clínica (UM).", "Jefe de Residentes en Hospital Universitario.", "Profesor/Docente en el grado de Medicina."]'
+                            data-fb="https://facebook.com/tu-link"
+                            data-ig="https://instagram.com/tu-link"
+                            data-web="https://tu-sitio.com">
+                            <img src="contacto.png" alt="Sello Médico">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 2 -->
+                <div class="team__column">
+                    <img src="modelo_contacto_02.jpg" alt="Dr. Juan Torres Maldonado" class="team__img">
+                    <div class="team__badge">
+                        <div class="team__badge-info">
+                            <h4>Dr. Juan Torres Maldonado</h4>
+                            <p>Científico</p>
+                        </div>
+                        <div class="team__badge-icon">
+                            <img src="contacto.png" alt="Sello Médico">
+                        </div>
+                    </div>
+                    <div class="team__bubble team__bubble--bottom-right">
+                        "Tu tranquilidad no depende de la validación externa"
+                    </div>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="team__column">
+                    <div class="team__bubble team__bubble--top-left">
+                        "Priorizar tu paz y tu bienestar no es egoísmo"
+                    </div>
+                    <img src="modelo_contacto_03.jpg" alt="Dr. Juan Torres Maldonado" class="team__img">
+                    <div class="team__badge">
+                        <div class="team__badge-info">
+                            <h4>Dr. Juan Torres Maldonado</h4>
+                            <p>Científico</p>
+                        </div>
+                        <div class="team__badge-icon">
+                            <img src="contacto.png" alt="Sello Médico">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Footer-->
+        <footer class="footer">
+            
+            <div class="footer__top-row">
+                <img src="logotipo.ico" alt="Logo IN" class="footer__logo">
+                <a href="#" target="_blank" class="footer__social-icon"><i class="ri-instagram-fill"></i></a>
+                <a href="#" target="_blank" class="footer__social-icon"><i class="ri-facebook-circle-fill"></i></a>
+                <a href="#" target="_blank" class="footer__social-icon"><i class="ri-threads-fill"></i></a>
+            </div>
+
+            <div class="footer__bottom-row">
+                <span class="footer__text">Red Universitaria de Nutrición (RUN) | Desarrollador BSA</span>
+                <a href="#" target="_blank" class="footer__social-icon footer__social-icon--small"><i class="ri-instagram-fill"></i></a>
+            </div>
+        </footer>
+
+        <button class="desktop-theme-fab theme-toggle-trigger">
+            <i class="theme-icon ri-sun-fill"></i>
+        </button>
+
+        <!-- MODAL DE EQUIPO (Oculto por defecto) -->
+        <div class="team-modal" id="teamModal">
+            <div class="team-modal__overlay" id="closeModalOverlay"></div>
+            <div class="team-modal__content">
+                <!-- Botón cerrar (X) superior -->
+                <button class="team-modal__close-top" id="closeModalBtnTop"><i class="ri-close-line"></i></button>
+
+                <div class="team-modal__left">
+                    <img src="" alt="Doctor" id="modalImg" class="team-modal__img">
+                </div>
+
+                <!-- Columna Derecha: Información -->
+                <div class="team-modal__right">
+                    <h3 id="modalName" class="team-modal__name">Nombre del Doctor</h3>
+                    <div class="team-modal__pill"><span id="modalRole">Rol Profesional</span></div>
+
+                    <div class="team-modal__section">
+                        <div class="team-modal__section-title">
+                            <div class="dot"></div> TRAYECTORIA PROFESIONAL
+                        </div>
+                        <ul id="modalList" class="team-modal__list">
+                        </ul>
+                    </div>
+
+                    <div class="team-modal__footer">
+                        <div class="team-modal__socials">
+                            <a href="#" target="_blank" id="modalFb" class="team-modal__social-btn"><i class="ri-facebook-fill"></i></a>
+                            <a href="#" target="_blank" id="modalIg" class="team-modal__social-btn"><i class="ri-instagram-line"></i></a>
+                            <a href="#" target="_blank" id="modalWeb" class="team-modal__social-btn"><i class="ri-global-line"></i></a>
+                        </div>
+                        <button class="team-modal__close-btn" id="closeModalBtnBottom">Cerrar ficha &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="module" src="logica.js"></script> 
+    </body>
+</html>
